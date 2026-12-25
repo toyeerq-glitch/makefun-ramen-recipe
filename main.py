@@ -1,5 +1,6 @@
 from pathlib import Path
 
+# A one-line recipe for rich ramen, from simmering broth to the final slurp.
 SENTENCE = "Simmer rich broth, cook noodles al dente, top with ajitama, chashu, nori, scallions and chili oil, then slurp immediately."
 
 

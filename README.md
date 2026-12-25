@@ -4,4 +4,4 @@
 
 # Ramen Recipe
 
-Simmer rich broth, cook noodles al dente, top with ajitama, chashu, nori, scallions and chili oil, then slurp immediately.
+A fast, flavorful route from simmering broth to a steaming bowl of ramen.
